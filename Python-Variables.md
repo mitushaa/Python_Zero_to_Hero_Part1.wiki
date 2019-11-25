@@ -17,6 +17,7 @@
 `print(a)`
 
 ## Coding Exercise 1 
-Write a code to get a number 100 using variables.
+Write a code to get a number 100 using variables.<br>
+[Link here for the solution](https://github.com/mitushaa/Python_Zero_to_Hero_Part1/blob/master/Python%20Variables/PythonVariableCodingEx1.py)
 
 
