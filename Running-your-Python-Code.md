@@ -28,7 +28,8 @@ Let's get started with our very first "Hello World" program
 
 ## Creating a Comment
 Comments start with a #, and Python will ignore them:<br>
-#This is a comment
+
+#This is a comment<br>
 `print("Hello, World!")`
 
 
