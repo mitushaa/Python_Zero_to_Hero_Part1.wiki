@@ -3,6 +3,12 @@
 2. There are various options available for development environment.
 3. There are mainly three types of environment
 * **Text Editors** (Sublime Text, Atom, etc)
-* **Full IDEs** (Pycharm, Spyder)
+
+    [Installing Sublime Editor](https://www.sublimetext.com/3)<br>
+    [Installing Atom Editor](https://atom.io/)
+* **Full IDEs** (Pycharm, Spyder)<br>
+    [Installing Pycharm](https://www.jetbrains.com/pycharm/download/)
 * **Notebook environment** (Jupyter)
+
+Choose whichever development environment you prefer :) 
 
