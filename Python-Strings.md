@@ -20,3 +20,6 @@ It has the following syntax:
 **Start** is the numerical index for the slice start.<br>
 **Stop** is the index you will go up to.<br>
 **Step** is the size of the jump you take.<br>
+
+## Example of Slicing
+`'education'`  [3:6] returns `cat`
