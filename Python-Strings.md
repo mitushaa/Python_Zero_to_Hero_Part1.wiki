@@ -22,4 +22,12 @@ It has the following syntax:
 **Step** is the size of the jump you take.<br>
 
 ## Example of Slicing
-`'education'`  [3:6] returns `cat`
+`'education'`  [3:6] returns `cat` <br>
+
+## Coding Problem 1<br>
+Use String Slicing to get the word `'wit'` from `twitter`<br>
+[Link to the solution](https://github.com/mitushaa/Python_Zero_to_Hero_Part1/blob/master/Python%20Strings/PythonStringCodingEx1.py)
+
+
+
+
