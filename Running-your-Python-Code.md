@@ -21,5 +21,17 @@ Let's get started with our very first "Hello World" program
 * Python uses indentation to indicate a block of code.
 * Python will give you an error if you skip indentation.
 
+## Python Comments
+* Comments can be used to explain Python code.
+* Comments can be used to make the code more readable.
+* Comments can be used to prevent execution when testing code.
+
+## Creating a Comment
+Comments start with a #, and Python will ignore them:<br>
+#This is a comment
+`print("Hello, World!")`
+
+
+
 
 
