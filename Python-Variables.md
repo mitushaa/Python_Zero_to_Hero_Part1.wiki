@@ -16,8 +16,13 @@
 `a = 100`<br>
 `print(a)`
 
-## Coding Exercise 1 
+## Coding Exercise 1
 Write a code to get a number 100 using variables.<br>
-[Link here for the solution](https://github.com/mitushaa/Python_Zero_to_Hero_Part1/blob/master/Python%20Variables/PythonVariableCodingEx1.py)
+[Link to the solution](https://github.com/mitushaa/Python_Zero_to_Hero_Part1/blob/master/Python%20Variables/PythonVariableCodingEx1.py)
+
+## Coding Exercise 2
+Create a variable called c, assign a + b to it, and display the result.<br>
+[Link to the solution](https://github.com/mitushaa/Python_Zero_to_Hero_Part1/blob/master/Python%20Variables/PythonVariableCodingEx2.py)
+
 
 
