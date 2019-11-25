@@ -1,6 +1,6 @@
 # Python Numbers
 
-## There are 3 number types in Python
+###  We are going to explore following number types in Python
 * int
 * float
 * complex<br>
