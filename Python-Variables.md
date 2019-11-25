@@ -16,5 +16,7 @@
 `a = 100`<br>
 `print(a)`
 
+## Coding Exercise 1 
+Write a code to get a number 100 using variables.
 
 
