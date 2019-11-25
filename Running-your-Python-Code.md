@@ -12,7 +12,14 @@ Let's get started with our very first "Hello World" program
 
 `print("Hello World")`
 
-[Link to the Hello World Code](https://github.com/mitushaa/Python_Zero_to_Hero_Part1/blob/master/helloworld.py) 
+[Link to the Hello World Code](https://github.com/mitushaa/Python_Zero_to_Hero_Part1/blob/master/helloworld.py) <br>
+
+## Python Indentation
+* Indentation refers to the spaces at the beginning of a code line.
+* Where in other programming languages the indentation in code is for readability only, the indentation in Python is very 
+  important.
+* Python uses indentation to indicate a block of code.
+
 
 
 
