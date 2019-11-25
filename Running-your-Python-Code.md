@@ -8,5 +8,11 @@ The way to run a python file is like this on the command line:
 
 * And then we use Juypter notebook (Very popular for the beginners)
 
+Let's get started with our very first "Hello World" program
+
+`print("Hello World")`
+
+[Link to the Hello World Code](https://github.com/mitushaa/Python_Zero_to_Hero_Part1/blob/master/helloworld.p) 
+
 
 
