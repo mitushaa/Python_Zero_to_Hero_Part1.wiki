@@ -11,9 +11,9 @@ We will cover following topics and a Milestone Project
 7. [Python Numbers](https://github.com/mitushaa/Python_Zero_to_Hero_Part1/wiki/Python-Numbers)
 8. [Python Strings](https://github.com/mitushaa/Python_Zero_to_Hero_Part1/wiki/Python-Strings)
 9. [Python Collections](https://github.com/mitushaa/Python_Zero_to_Hero_Part1/wiki/Python-Collections)
-10.[Python Booleans](https://github.com/mitushaa/Python_Zero_to_Hero_Part1/wiki/Python-Booleans)
-11.
-12.
+10. [Python Booleans](https://github.com/mitushaa/Python_Zero_to_Hero_Part1/wiki/Python-Booleans)
+11. [Python Comparison Operators](https://github.com/mitushaa/Python_Zero_to_Hero_Part1/wiki/Python-Comparison-Operators)
+12. [Python Statements](https://github.com/mitushaa/Python_Zero_to_Hero_Part1/wiki/Python-Statements)
 13.
 14.
 15.
