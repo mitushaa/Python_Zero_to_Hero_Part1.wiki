@@ -39,6 +39,15 @@ With the while loop we can execute a set of statements as long as a condition is
 Example:<br>
 **While my dogs are still hungry, keep feeding my dog**
 ![](https://miro.medium.com/max/941/1*twe8TZqeU3t5zTFYVxq_3g.png)
+## Example
+Print i as long as i is less than 6:
+
+![](https://miro.medium.com/max/466/1*dPYc6xSBucYuEV6BovZo3w.png)
+
+## Using the Break Statement
+
+With the break statement we can stop the loop even if the while condition is true:<br>
+![](https://miro.medium.com/max/481/1*GgKM2frAO2u3OAyxsEPRRg.png)
 
 
 
