@@ -29,6 +29,16 @@ The **elif** keyword is pythons way of saying "**if the previous conditions were
 The **else** keyword catches anything which isn't caught by the preceding conditions.<br>
 ![](https://miro.medium.com/max/645/1*U5wE1dexRafCIbjurQeG_Q.png)
 
+## Python While Loops
+Python has two loop commands:
+* while loops
+* for loops
+
+## The while Loop
+With the while loop we can execute a set of statements as long as a condition is** true**.<br>
+Example:<br>
+**While my dogs are still hungry, keep feeding my dog**
+![](https://miro.medium.com/max/941/1*twe8TZqeU3t5zTFYVxq_3g.png)
 
 
 
