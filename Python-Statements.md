@@ -25,6 +25,10 @@ Python supports the usual logical conditions from mathematics:<br>
 The **elif** keyword is pythons way of saying "**if the previous conditions were not true, then try this condition**".<br>
 ![](https://miro.medium.com/max/703/1*sC3aRVCPoKpCWD1EtccWOA.png)
 
+## Using **Else**
+The **else** keyword catches anything which isn't caught by the preceding conditions.<br>
+![](https://miro.medium.com/max/645/1*U5wE1dexRafCIbjurQeG_Q.png)
+
 
 
 
