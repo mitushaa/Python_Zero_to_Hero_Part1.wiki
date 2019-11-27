@@ -14,7 +14,8 @@ We will cover following topics and a Milestone Project
 10. [Python Booleans](https://github.com/mitushaa/Python_Zero_to_Hero_Part1/wiki/Python-Booleans)
 11. [Python Comparison Operators](https://github.com/mitushaa/Python_Zero_to_Hero_Part1/wiki/Python-Comparison-Operators)
 12. [Python Statements](https://github.com/mitushaa/Python_Zero_to_Hero_Part1/wiki/Python-Statements)
-13.
-14.
-15.
-16.
+13. [Python Methods and Functions](https://github.com/mitushaa/Python_Zero_to_Hero_Part1/wiki/Python-Methods-and-Functions)
+14. [Coding Exercises](https://github.com/mitushaa/Python_Zero_to_Hero_Part1/wiki/Final-Coding-Exercises)
+15. [Milestone Project- 1](https://github.com/mitushaa/Python_Zero_to_Hero_Part1/wiki/Milestone-Project---1)
+
+
