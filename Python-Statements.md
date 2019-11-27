@@ -47,7 +47,22 @@ Print i as long as i is less than 6:
 ## Using the Break Statement
 
 With the break statement we can stop the loop even if the while condition is true:<br>
+## Example
+Exit the loop when i is 3:
 ![](https://miro.medium.com/max/481/1*GgKM2frAO2u3OAyxsEPRRg.png)
+
+## Using the Continue Statement
+With the continue statement we can stop the current iteration, and continue with the next:
+## Example
+Continue to the next iteration if i is 3:<br><br>
+![](https://miro.medium.com/max/639/1*s1fQI6Ec2vkD-PVL6bmt9Q.png)
+## Using the Else Statement
+With the else statement we can run a block of code once when the condition no longer is true:<br>
+## Example
+Print a message once the condition is false:<br><br>
+![](https://miro.medium.com/max/729/1*UWr32GMfqHqWU75QF7HAsQ.png)
+
+
 
 
 
