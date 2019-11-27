@@ -1,1 +1,33 @@
 # Python Statements
+
+Let’s begin to learn about the control flow.<br>
+We open only want certain code to execute when a particular condition has been met.<br><br>
+Example:<br>
+**If my dog is hungry (some condition), then I will feed the dog (some action)**
+
+## Python Conditions and If statements
+Python supports the usual logical conditions from mathematics:<br>
+* Equals: `a == b`
+* Not Equals: `a != b`
+* Less than: `a < b`
+* Less than or equal to: `a <= b`
+* Greater than: `a > b`
+* Greater than or equal to: `a >= b`
+
+## To control this flow of logic we use some keywords like
+* If
+* Elif
+* else
+
+## Example of If statement: <br>
+![](https://miro.medium.com/max/853/1*Rlhivpf2egnpAyPWmR6BDA.png)
+## Using **Elif** Condition
+The **elif** keyword is pythons way of saying "**if the previous conditions were not true, then try this condition**".<br>
+![](https://miro.medium.com/max/703/1*sC3aRVCPoKpCWD1EtccWOA.png)
+
+
+
+
+
+
+
