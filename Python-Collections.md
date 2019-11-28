@@ -26,7 +26,10 @@ Print the second item of the list:<br><br>
 ## Coding Exercise 
 1. Print the last item of the list: **["John", "happy", "Bob"]** - [Solution](https://github.com/mitushaa/Python_Zero_to_Hero_Part1/blob/master/Python%20Collections/PythonCollectionEx1.py)<br><br>
 2. Return the third, fourth, and fifth item: **["black", "yellow", "pink", "green", "purple", "white", "grey"]** - [Solution](https://github.com/mitushaa/Python_Zero_to_Hero_Part1/blob/master/Python%20Collections/PythonCollectionEx2.py)
-3. Return the items from the beginning to "green": **["black", "yellow", "pink", "green", "purple", "white", "grey"]**
+3. Return the items from the beginning to "green": **["black", "yellow", "pink", "green", "purple", "white", "grey"]** - [Solution](https://github.com/mitushaa/Python_Zero_to_Hero_Part1/blob/master/Python%20Collections/PythonCollectionEx3.py)
+4. Change the second item "Pink" to "Blue": **["black", "yellow", "pink", "green", "purple", "white", "grey"]** - [Solution](https://github.com/mitushaa/Python_Zero_to_Hero_Part1/blob/master/Python%20Collections/PythonCollectionEx4.)
+
+
 
 
 
