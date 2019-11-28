@@ -44,6 +44,7 @@ To add an item at the specified index, use the `insert()` method:
 The `remove()` method removes the specified item:
 ## Example
 ![](https://miro.medium.com/max/974/1*Rj8Ar5gN9Rwc6B7uBxfgsQ.png)
+## Using Python Tuples
 
 
 
@@ -68,6 +69,7 @@ The `remove()` method removes the specified item:
 
 
 
+## Using Python Sets
 * A set is a collection that is unordered and unindexed. 
 * In Python, sets are written with curly brackets.<br><br>
 
@@ -75,3 +77,10 @@ The `remove()` method removes the specified item:
 ## Example
 Create a Set:<br>
 ![](https://miro.medium.com/max/821/1*ucNhJdtmYNNQLGSNe7Fijw.png)
+
+## Using Python Dictionaries
+A dictionary is a collection which is unordered, changeable and indexed. In Python dictionaries are written with curly brackets, and they have keys and values.
+## Example
+Create and print a dictionary:<br><br>
+
+![](https://miro.medium.com/max/848/1*Hj7C0lXdSRqErKIbkr9JPg.png)
