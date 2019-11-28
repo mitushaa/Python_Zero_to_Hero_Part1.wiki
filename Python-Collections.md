@@ -37,9 +37,16 @@ To add an item to the end of the list, use the `append()` method:
 ![](https://miro.medium.com/max/975/1*cuKxau_C19zMkxpNiTJtDA.png)
 
 ## Using insert() in Python
-To add an item at the specified index, use the insert() method:
+To add an item at the specified index, use the `insert()` method:
 ## Example
 ![](https://miro.medium.com/max/971/1*_1sk1kw_bOIM8D3rcZ2XRQ.png)
+## Using remove() in Python
+The `remove()` method removes the specified item:
+## Example
+![](https://miro.medium.com/max/974/1*Rj8Ar5gN9Rwc6B7uBxfgsQ.png)
+
+
+
 
 
 
