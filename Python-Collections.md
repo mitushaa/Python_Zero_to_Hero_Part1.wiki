@@ -11,6 +11,7 @@ There are four collection data types in the Python programming language:
 ## Using Python Lists
 * A list is a collection which is ordered and changeable. 
 * In Python lists are written with square brackets.
+![](https://miro.medium.com/max/1189/1*mIynbjwQ-rbkXLmdwWW-Hw.png)
 
 ## Example
 Print the list:<br><br>
