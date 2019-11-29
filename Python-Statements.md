@@ -80,8 +80,8 @@ Exit the loop when x is "Maruti" ["alto", "maruti", "ferrari"]: [Solution](https
 
 ## Using Continue Statement
 With the continue statement we can stop the current iteration of the loop, and continue with the next:
-## Do not print "maruti" from ["alto", "maruti", "ferrari"]
-# Using Nested Loops
+Do not print "maruti" from ["alto", "maruti", "ferrari"]
+## Using Nested Loops
 
 A nested loop is a loop inside a loop.<br>
 The "inner loop" will be executed one time for each iteration of the "outer loop":
