@@ -78,6 +78,22 @@ With the break statement we can stop the loop before it has looped through all t
 ## Coding Exercise- 
 Exit the loop when x is "Maruti" ["alto", "maruti", "ferrari"]: [Solution](https://github.com/mitushaa/Python_Zero_to_Hero_Part1/blob/master/Python%20Collections/PythonCollectionEx7.py)
 
+## Using Continue Statement
+With the continue statement we can stop the current iteration of the loop, and continue with the next:
+## Do not print "maruti" from ["alto", "maruti", "ferrari"]
+# Using Nested Loops
+
+A nested loop is a loop inside a loop.<br>
+The "inner loop" will be executed one time for each iteration of the "outer loop":
+
+## Example 
+Print each adjective for every fruit:<br>
+![](https://miro.medium.com/max/1219/1*bqmDQWyi_ReovNiUDyR2Xw.png)
+
+
+
+
+
 
 
 
