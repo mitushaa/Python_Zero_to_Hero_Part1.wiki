@@ -62,6 +62,34 @@ With the else statement we can run a block of code once when the condition no lo
 Print a message once the condition is false:<br><br>
 ![](https://miro.medium.com/max/729/1*UWr32GMfqHqWU75QF7HAsQ.png)
 
+## Using For Loops
+A `for` loop is used for iterating over a sequence (that is either a list, a tuple, a dictionary, a set, or a string).
+
+## Example 
+Print each car in a car list:<br>
+![](https://miro.medium.com/max/749/1*XhCthDTJV-AtbiwkDaIfeg.png)<br>
+
+TRY THIS:<br>
+![](https://miro.medium.com/max/504/1*Ez791IiAsbkYbUbUjcuJ4A.png)
+
+## Using the Break Statement
+With the break statement we can stop the loop before it has looped through all the items.
+
+## Coding Exercise- 
+Exit the loop when x is "Maruti" ["alto", "maruti", "ferrari"]: [Solution](https://github.com/mitushaa/Python_Zero_to_Hero_Part1/blob/master/Python%20Collections/PythonCollectionEx7.py)
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
