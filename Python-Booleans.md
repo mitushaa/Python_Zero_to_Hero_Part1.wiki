@@ -7,9 +7,8 @@ Booleans represent one of two values: `True` or `False`
 
 Print a message based on whether the condition is True or False:<br>
 
-**a= 100<br>**
-**b= 20<br>**
-**if b>a:<br>**
-  **print("b is greater than a")<br>**
-**else<br>**
-  **print("b is not greater than a")**
+![](https://miro.medium.com/max/899/1*vnEUwNWdLKQhOlwocMe1uw.png)
+
+## Example
+
+![](https://miro.medium.com/max/618/1*YFjBC2UuZoE3Xj-T6700VQ.png)
