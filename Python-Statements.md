@@ -48,13 +48,14 @@ Print i as long as i is less than 6:
 
 With the break statement we can stop the loop even if the while condition is true:<br>
 ## Example
-Exit the loop when i is 3:
+Exit the loop when i is 3:<br><br>
 ![](https://miro.medium.com/max/481/1*GgKM2frAO2u3OAyxsEPRRg.png)
 
 ## Using the Continue Statement
 With the continue statement we can stop the current iteration, and continue with the next:
 ## Example
 Continue to the next iteration if i is 3:<br><br>
+
 ![](https://miro.medium.com/max/639/1*s1fQI6Ec2vkD-PVL6bmt9Q.png)
 ## Using the Else Statement
 With the else statement we can run a block of code once when the condition no longer is true:<br>
@@ -80,7 +81,7 @@ Exit the loop when x is "Maruti" ["alto", "maruti", "ferrari"]: [Solution](https
 
 ## Using Continue Statement
 With the continue statement we can stop the current iteration of the loop, and continue with the next:
-Do not print "maruti" from ["alto", "maruti", "ferrari"]
+Do not print "maruti" from ["alto", "maruti", "ferrari"]<br><br>
 ![](https://miro.medium.com/max/880/1*NKW70HLmprTP2ao3pPOA9w.png)
 ## Using Nested Loops
 
