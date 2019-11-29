@@ -18,8 +18,8 @@ The following example shows how to use a default parameter value.<br>
 ![](https://miro.medium.com/max/647/1*o9QNecJ8_Lo6IjQVBz-Enw.png)
 
 ## Coding Exercise
-1. Create a function named my_function and print "Good Morning"- 
-2. Inside a function with two parameters, print the first parameter.**(def my_function(name, surname))** - 
+1. Create a function named **my_function** and print **"Good Morning"**- [Solution](https://github.com/mitushaa/Python_Zero_to_Hero_Part1/blob/master/Python%20Functions/PythonFunctionEx1.py)
+2. Create a function(name) and print **"Vicky Peter"**-  [Solution](https://github.com/mitushaa/Python_Zero_to_Hero_Part1/blob/master/Python%20Functions/PythonFunctionEx2.py)
 
 
 
